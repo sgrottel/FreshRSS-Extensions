@@ -264,7 +264,7 @@ There are some FreshRSS extensions out there, developed by community members.
 
 * [YouTube Duration](https://github.com/cevvalkoala/xExtension-YouTubeDuration): Add YouTube video duration or Shorts markers to new YouTube entry titles using the YouTube Data API, a local cache and configurable system-wide formatting.
 * [Save Audio](https://github.com/cevvalkoala/xExtension-SaveAudio): Add a download audio button to headline bars of the articles which contain an audio. Useful for downloading podcast episodes.
-* [Fetch and Summarize](https://github.com/cevvalkoala/xExtension-FetchAndSummarize): Add a button to headline bars of the articles to fetch the linked article and summarize it. If the article cannot be fetched, the extension summarizes the text in the feed item.
+* [Fetch and Summarize](https://github.com/cevvalkoala/xExtension-FetchAndSummarize): Automatically fetch and summarize new feed items in selected feeds. Also add a button to headline bars of the articles to manually add the linked article to the processing queue. If the article cannot be fetched, the extension summarizes the text in the feed item.
 
 ### By [@barrymieny](https://github.com/barrymieny)
 
@@ -301,8 +301,16 @@ There are some FreshRSS extensions out there, developed by community members.
 * [Daily Digest](https://github.com/stdAri/xExtension-DailyDigest): Scheduled AI digests of new articles (combined or per category) via any OpenAI-compatible API, with numbered citations deep-linking into FreshRSS.
 * [Extension Shortcuts](https://github.com/stdAri/xExtension-ExtensionShortcuts): Lists every enabled extension that has a configuration page in the settings menu (sidebar and header gear menu), so its settings are one click away.
 
+### By [@konkere](https://github.com/konkere)
+
+* [Entity Exorcist](https://github.com/konkere/xExtension-EntityExorcist): Fix malformed HTML entities in article titles from selected RSS feeds.
+
 ### By [@alteredpark](https://github.com/alteredpark)
 
 * [KumoFavicons](https://github.com/alteredpark/Kumo/tree/main/freshrss/xExtension-KumoFavicons): Refreshes ageing feed icons after scheduled feed refreshes, a few at a time, so pages never wait for an icon download (system extension).
 * [KumoReader](https://github.com/alteredpark/Kumo/tree/main/freshrss/xExtension-KumoReader): Drops YouTube Shorts, lists video chapters under the player, pauses videos you leave, adds a published-date column and aligns the star and read buttons, each with its own switch.
 * [KumoStash](https://github.com/alteredpark/Kumo/tree/main/freshrss/xExtension-KumoStash): Sends starred articles to Karakeep, Linkwarden, Linkding or a webhook, with tags, category destinations, filters, a retry queue, optional star removal and a *Share* button.
+
+### By [@agentoprimus](https://github.com/agentoprimus)
+
+* [Save Article](https://github.com/agentoprimus/freshrss-save-article): Save any web page by its URL, even if you do not subscribe to its site: the readable text is stored as a normal article in a “Saved articles” feed.
